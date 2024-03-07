@@ -14,6 +14,7 @@
 
  **_Apagar salas:_** Da mesma forma que os cursos, se uma sala de aula não estiver mais disponível ou não for necessária, o administrador pode excluí-la do sistema do totem. Isso garante que apenas salas ativas e relevantes sejam exibidas aos usuários.
 
+  O administrador também pode fazer logout do sistema quando necessário. Ao fazer logout, ele encerra sua sessão e garante a segurança do acesso ao totem de autoatendimento do Senai. Isso é importante para proteger os dados e garantir que apenas usuários autorizados possam acessar e gerenciar o sistema.
 
 **_O aluno:_** É o usuario comum do totem, ele não acessa nada alem das informações pré alocadas no totem, assim como não possui senha ou usuario proprio.
 
@@ -32,5 +33,3 @@
  **_Fotos das salas:_** Os alunos podem visualizar fotos das salas de aula disponíveis, o que ajuda na familiarização com o ambiente de aprendizado.
 
  **_Baixar informações das salas:_** Os alunos têm a opção de baixar informações sobre as salas de aula, como capacidade, equipamentos e localização, para referência futura ou planejamento de eventos.
-
- O administrador também pode fazer logout do sistema quando necessário. Ao fazer logout, ele encerra sua sessão e garante a segurança do acesso ao totem de autoatendimento do Senai. Isso é importante para proteger os dados e garantir que apenas usuários autorizados possam acessar e gerenciar o sistema.
