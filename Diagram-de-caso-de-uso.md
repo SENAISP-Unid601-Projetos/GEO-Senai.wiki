@@ -1,5 +1,7 @@
 ### **_Diagrama de caso de uso projeto GEO-Senai_**
-![Diagrama_Geo-Senai_Templarios pdf drawio](https://github.com/SSancaSH-Projetos/GEO-Senai/assets/135358808/7adf1452-5f31-4f7f-83e6-a41e6d379aad) 
+
+![Diagrama_Caso_de_uso_GeoSenai](https://github.com/SSancaSH-Projetos/GEO-Senai/assets/135358808/69634007-e6f2-457c-b5fa-0c31512df9c3)
+
 
 **_Administrador:_** É a pessoa responsável por gerenciar o totem de autoatendimento do Senai. Ele tem acesso privilegiado que permite alterar informações do totem.
 
